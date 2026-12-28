@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>techkayacodes | Websites, Automations &amp; Monthly Care for Small Businesses</title>
+<meta name="description" content="Fixed-price automations, small-business websites, and monthly site &amp; automation care — built by an enterprise IT pro (8+ yrs) with 241 merged open-source PRs.">
+<meta property="og:title" content="techkayacodes | Websites, Automations &amp; Monthly Care">
+<meta property="og:description" content="Fixed prices, written scope, no surprises. Built by an enterprise IT pro with 8+ years experience and 241 merged open-source PRs.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f141a">
+<style>
+:root{
+  --ink:#0f141a;
+  --ink2:#18212b;
+  --ink3:#24303e;
+  --text:#1f2933;
+  --muted:#52606d;
+  --line:#dfe5ec;
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --acc:#0f9d8a;
+  --acc2:#0b7a6b;
+  --acc-soft:#e6f7f4;
+  --acc-glow:rgba(15,157,138,.18);
+  --shadow:0 1px 2px rgba(15,20,26,.05),0 8px 24px rgba(15,20,26,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.mono{font-family:"Cascadia Code",Consolas,"SF Mono",Menlo,monospace}
+a{color:var(--acc2);text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+header{
+  background:radial-gradient(1100px 460px at 82% -10%, rgba(15,157,138,.20), transparent 65%), var(--ink);
+  color:#fff;
+  border-bottom:1px solid #1f2b37;
+}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:700;font-size:19px;color:#fff;text-decoration:none;letter-spacing:-.2px}
+.logo span{color:#2dd4bf}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;align-items:center}
+nav ul a{color:#cbd5e1;text-decoration:none;font-size:15px;font-weight:500;transition:color .15s}
+nav ul a:hover{color:#fff}
+nav ul a.nav-cta{background:var(--acc);color:#fff;padding:8px 14px;border-radius:7px;font-weight:600}
+nav ul a.nav-cta:hover{background:var(--acc2)}
+
+.hero{padding:60px 0 74px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:600;color:#7ee0d1;
+  background:rgba(15,157,138,.12);border:1px solid rgba(45,212,191,.28);
+  padding:5px 12px;border-radius:999px;margin-bottom:20px;
+}
+.hero h1{font-size:46px;line-height:1.1;margin:0 0 18px;max-width:800px;letter-spacing:-.02em}
+.hero p.lead{font-size:19px;color:#cbd5e1;max-width:690px;margin:0 0 28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;background:var(--acc);color:#fff;text-decoration:none;
+  font-weight:600;padding:13px 22px;border-radius:8px;border:0;font-size:16px;
+  transition:background .15s, transform .12s;
+}
+.btn:hover{background:var(--acc2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:1.5px solid #425366;color:#fff}
+.btn.ghost:hover{border-color:#7ee0d1;background:rgba(126,224,209,.06)}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px;max-width:860px}
+.stat{background:rgba(24,33,43,.88);border:1px solid var(--ink3);border-radius:12px;padding:18px 20px}
+.stat b{display:block;font-size:28px;color:#fff;line-height:1.15;margin-bottom:4px}
+.stat small{color:#9fb0c0;font-size:14px;display:block}
+
+section{padding:72px 0}
+section h2{font-size:32px;line-height:1.2;margin:0 0 10px;letter-spacing:-.015em}
+.sub{color:var(--muted);font-size:18px;margin:0 0 36px;max-width:740px}
+
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.offer{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:28px;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  position:relative;
+}
+.offer.best{
+  border:2px solid var(--acc);
+  box-shadow:0 4px 28px var(--acc-glow);
+}
+.badge-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--acc2)}
+.pill{
+  font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;
+  background:var(--acc-soft);color:var(--acc2);padding:3px 9px;border-radius:999px;
+}
+.offer h3{margin:0 0 4px;font-size:21px;line-height:1.25}
+.for-who{color:var(--muted);font-size:14px;margin:0 0 12px}
+.price{font-size:38px;font-weight:700;margin:4px 0 2px;line-height:1.1;color:var(--ink)}
+.price span{font-size:16px;font-weight:600;color:var(--muted)}
+.when{color:var(--muted);font-size:14px;margin-bottom:16px}
+.offer ul{padding-left:19px;margin:0 0 16px}
+.offer li{margin-bottom:7px;font-size:15px}
+.not{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.offer .btn{margin-top:18px;text-align:center}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:var(--shadow)}
+.step:before{
+  counter-increment:s;content:counter(s);display:inline-grid;place-items:center;
+  width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;
+  font-weight:700;font-size:14px;margin-bottom:12px;
+}
+.step h4{margin:0 0 6px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14.5px}
+
+.dark{background:var(--ink);color:#e6edf3}
+.dark .sub{color:#9fb0c0}
+.prs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.pr{background:var(--ink2);border:1px solid var(--ink3);border-radius:12px;padding:18px 20px;transition:border-color .15s}
+.pr:hover{border-color:var(--acc)}
+.pr a{color:#7ee0d1;text-decoration:none;font-weight:600;word-break:break-word}
+.pr a:hover{text-decoration:underline}
+.pr p{margin:6px 0 0;color:#cbd5e1;font-size:15px}
+.note{font-size:13.5px;color:#93a4b5;margin-top:20px}
+
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:var(--shadow)}
+.proj h4{margin:0 0 8px;font-size:18px}
+.proj p{margin:0;color:var(--muted);font-size:15px}
+
+.about{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:start}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--shadow)}
+.facts b{font-size:16px;display:block;margin-bottom:10px}
+.facts ul{margin:0;padding-left:20px}
+.facts li{margin-bottom:8px;font-size:15px}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;font-size:16px}
+details p{margin:10px 0 0;color:var(--muted);font-size:15px}
+
+.contact{text-align:center}
+.contact .btn{font-size:18px;padding:15px 28px}
+.contact-meta{margin-top:16px;font-size:14px;color:#9fb0c0}
+.boundary-box{
+  max-width:680px;margin:24px auto 0;padding:14px 18px;
+  border:1px solid var(--ink3);border-radius:10px;background:rgba(24,33,43,.7);
+  font-size:13.5px;color:#9fb0c0;text-align:left;
+}
+
+footer{background:#0b0f14;color:#8b97a3;font-size:14px;padding:28px 0;text-align:center;border-top:1px solid #1b242f}
+footer a{color:#cbd5e1}
+
+@media (max-width:900px){
+  .offers,.steps,.prs,.projects,.about,.stats{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero{padding:44px 0 56px}
+  .hero h1{font-size:31px}
+  .hero p.lead{font-size:17px}
+  nav ul{display:none}
+  section{padding:52px 0}
+  .price{font-size:34px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Primary">
+      <a class="logo mono" href="#top">tech<span>kaya</span>codes</a>
+      <ul>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#proof">Proof</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="nav-cta" href="#contact">Free fit check</a></li>
+      </ul>
+    </nav>
+    <div class="hero" id="top">
+      <div class="eyebrow mono">Queens, NY · Remote US · Fixed-Price Scope</div>
+      <h1>Websites and automations for small businesses, done right the first time.</h1>
+      <p class="lead">Fixed prices, written scope, no surprises. Built by an enterprise IT pro with 8+ years supporting hospitals, a university and a non-profit, and 241 merged external open-source pull requests.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#offers">See the 3 offers</a>
+        <a class="btn ghost" href="#contact">Ask a question</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b class="mono">241</b><small>merged external open-source PRs across 151 repos</small></div>
+        <div class="stat"><b class="mono">8+ yrs</b><small>enterprise IT support</small></div>
+        <div class="stat"><b class="mono">4.7M</b><small>lifetime views on my keyboard-shortcut YouTube channel</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="offers">
+    <div class="wrap">
+      <h2>Three fixed-price offers</h2>
+      <p class="sub">Pick the package that fits your bottleneck. Written scope up front, plain-English handoff, and if your project isn't a fit, I'll tell you before you pay a cent.</p>
+      <div class="offers">
+        <div class="offer">
+          <div class="badge-row"><span class="tag">Offer 1 · One-Time</span></div>
+          <h3>Automation Fix</h3>
+          <p class="for-who">For an owner or office manager doing the same computer task every week.</p>
+          <div class="price mono">$349</div>
+          <div class="when">Delivered within 7 days of our 20-minute discovery call</div>
+          <ul>
+            <li>One repetitive task automated: a Python or PowerShell script, or a clean workflow</li>
+            <li>Examples: clean and merge spreadsheets, rename and sort files, build a weekly report, route form entries to a sheet + email alert</li>
+            <li>Up to 2 connected tools or data sources</li>
+            <li>Plain-English README so anyone on your team can run it</li>
+            <li>30-minute handoff call (recorded if you want)</li>
+            <li>14 days of bug fixes after delivery</li>
+          </ul>
+          <div class="not"><b>Not included:</b> ongoing hosting, paid API or software fees, bank/payroll access, or anything touching patient health information (PHI) or payment card data.</div>
+          <a class="btn" href="mailto:kayaswork@gmail.com?subject=Automation%20Fix%20(%24349)%20%E2%80%94%20Fit%20Check">Book Automation Fix fit check</a>
+        </div>
+
+        <div class="offer best">
+          <div class="badge-row">
+            <span class="tag">Offer 2 · Featured</span>
+            <span class="pill">Monthly Continuity</span>
+          </div>
+          <h3>Monthly Automation &amp; Site Care</h3>
+          <p class="for-who">For small businesses that want their site, forms, and scripts kept healthy every month without hiring full-time IT.</p>
+          <div class="price mono">$249<span>/mo</span></div>
+          <div class="when">Monthly retainer · cancel anytime</div>
+          <ul>
+            <li>Keep your website, contact forms, and automation scripts running cleanly every month</li>
+            <li>Up to 2 small monthly updates, copy swaps, or script tweaks included</li>
+            <li>Monthly uptime, broken-link, and backup health check</li>
+            <li>Plain-English monthly summary of what was checked and updated</li>
+            <li>Priority 1-business-day email reply (evening/weekend delivery)</li>
+          </ul>
+          <div class="not"><b>Not included:</b> full site rebuilds, paid ad management, or anything touching patient health information (PHI) or payment card numbers.</div>
+          <a class="btn" href="mailto:kayaswork@gmail.com?subject=Monthly%20Automation%20%26%20Site%20Care%20(%24249%2Fmo)%20%E2%80%94%20Fit%20Check">Start Monthly Care</a>
+        </div>
+
+        <div class="offer">
+          <div class="badge-row"><span class="tag">Offer 3 · Full Launch</span></div>
+          <h3>Website + Lead Funnel</h3>
+          <p class="for-who">For a local service business (salon, contractor, tutor, cleaner) ready to turn visitors into bookings.</p>
+          <div class="price mono">$599</div>
+          <div class="when">Live within 14 days of receiving content · optional $199/mo care after launch</div>
+          <ul>
+            <li>Up to 4 pages: Home, Services, About, Contact</li>
+            <li>Email sign-up form connected to your email tool (Kit, Mailchimp, etc.)</li>
+            <li>Booking button or calendar embed from your booking tool</li>
+            <li>"Leave us a review" button linked to your real review page</li>
+            <li>Free analytics + basic on-page SEO (titles, descriptions, headings, alt text)</li>
+            <li>Connected to your own domain — you own every file and login</li>
+            <li>2 rounds of revisions</li>
+          </ul>
+          <div class="not"><b>Not included:</b> paid ads, logo design, online store, monthly fees for your tools, and never fake or bought reviews.</div>
+          <a class="btn" href="mailto:kayaswork@gmail.com?subject=Website%20%2B%20Lead%20Funnel%20(%24599)%20%E2%80%94%20Fit%20Check">Book Website fit check</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="sub">Simple on purpose. I work evenings and weekends, so every step, price, and handoff date is written down.</p>
+      <div class="steps">
+        <div class="step"><h4>Free 15-min fit check</h4><p>You tell me what you need. I confirm the offer fits, or tell you honestly that it doesn't.</p></div>
+        <div class="step"><h4>Written scope</h4><p>A one-page agreement lists what's included, the price, and the date. 50% to start (monthly care billed at the start of each month).</p></div>
+        <div class="step"><h4>Build + review</h4><p>You get a private preview link and your included revision round(s).</p></div>
+        <div class="step"><h4>Launch + handoff</h4><p>Final 50%, then it goes live. You get every login and file. You own it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof" class="dark">
+    <div class="wrap">
+      <h2>Proof you can click</h2>
+      <p class="sub">No made-up testimonials. Here is real, public work — every link goes to a merged pull request reviewed by that project's maintainers.</p>
+      <div class="prs">
+        <div class="pr"><a href="https://github.com/aws-samples/sample-collaborative-ai-dlc/pull/858">aws-samples/sample-collaborative-ai-dlc #858</a><p>Terraform: set ECR force_delete for non-production environments.</p></div>
+        <div class="pr"><a href="https://github.com/ChrisTitusTech/winutil/pull/5320">ChrisTitusTech/winutil #5320</a><p>Re-added WinDirStat to the Windows utility's install catalog, checked against its PowerShell build and schema.</p></div>
+        <div class="pr"><a href="https://github.com/evalvcr/evalvcr/pull/52">evalvcr/evalvcr #52</a><p>Security: an SSRF URL guard for a SARIF 2.1.0 security scorer.</p></div>
+        <div class="pr"><a href="https://github.com/jeremyckahn/chitchatter/pull/704">jeremyckahn/chitchatter #704</a><p>Security: download-origin tracking against spoofed downloads in a peer-to-peer chat app.</p></div>
+        <div class="pr"><a href="https://github.com/bloomberg/causal-ts/pull/140">bloomberg/causal-ts #140</a><p>Python: fixed a NumPy 2 deprecation warning in a permutation test path.</p></div>
+        <div class="pr"><a href="https://github.com/srpadmanabhuni/agentest">srpadmanabhuni/agentest</a><p>Co-maintainer: standards rules and an OpenTelemetry compatibility matrix.</p></div>
+      </div>
+      <p class="note">Contributions to public open-source projects. No affiliation with or endorsement by those organizations is implied. Full history: <a href="https://github.com/techkayacodes" style="color:#7ee0d1">github.com/techkayacodes</a></p>
+    </div>
+  </section>
+
+  <section id="built">
+    <div class="wrap">
+      <h2>Things I built and run</h2>
+      <p class="sub">Live projects so you can see how I build and explain technical systems before we work together.</p>
+      <div class="projects">
+        <div class="proj"><h4>Keyboard Cheat Codes</h4><p>A YouTube channel teaching keyboard shortcuts and IT tips (2,389 subscribers, 4.7M lifetime views), plus an interactive 3D keyboard playground and shortcut trainer: <a href="https://keyboardcheat.codes">keyboardcheat.codes</a>.</p></div>
+        <div class="proj"><h4>mech-switch-synth</h4><p>A zero-dependency JavaScript library that synthesizes mechanical keyboard sounds in the browser, published on npm.</p></div>
+        <div class="proj"><h4>Terminal &amp; workflow tools</h4><p>Automation hooks, developer workflow scripts, and shortcut reference tools — tested, documented, and open source.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:0">
+    <div class="wrap about">
+      <div>
+        <h2>Hi, I'm Mikael</h2>
+        <p>I've spent 8+ years in enterprise IT: hospitals, a university, and a non-profit. That job taught me two things that matter for your project: explain things in plain English, and don't leave until it works.</p>
+        <p>On evenings and weekends I write code: open-source fixes that other developers review and merge, my own tools, and fast small-business websites. I use modern AI developer tools in my workflow to move faster, and I test everything myself before you see it.</p>
+        <p>I'm based in Queens, New York, and work remotely with small businesses anywhere in the US.</p>
+      </div>
+      <div class="facts">
+        <b>Quick facts</b>
+        <ul>
+          <li>B.S. Computer Science &amp; Information Systems (CUNY)</li>
+          <li>CompTIA A+ certified</li>
+          <li>Python, PowerShell, Bash, TypeScript, HTML/CSS</li>
+          <li>Linux daily driver &amp; self-hosted homelab</li>
+          <li>241 merged external open-source PRs across 151 repos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details><summary>Do you have client reviews?</summary><p>Not on this page yet. I'd rather show you public, checkable code and live projects above than invent quotes. Verified client reviews will go here as clients leave them.</p></details>
+      <details><summary>How does Monthly Automation &amp; Site Care work?</summary><p>It's a flat $249/mo retainer with no long-term contract (cancel anytime). Each month I verify your site uptime, forms, backups, and scripts, send a plain-English report, and handle up to 2 small updates or tweaks.</p></details>
+      <details><summary>What do I need to send you?</summary><p>Your text (or rough notes I can tidy up), logo, photos, and access to your domain and any tools you want connected. I send a simple checklist right after our fit check.</p></details>
+      <details><summary>Who owns the website or script?</summary><p>You do, once final payment clears: every file, script, account, and login belongs to your business.</p></details>
+      <details><summary>Can you work with medical or payment card data?</summary><p>No. I don't accept, store, or process patient health information (PHI) or payment card numbers in freelance work. I'll point you to the right specialized provider instead.</p></details>
+      <details><summary>What if it isn't what I wanted?</summary><p>That's what the written scope and included revision rounds are for. If I can't deliver what's agreed in the scope, you get your deposit back.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="dark contact">
+    <div class="wrap">
+      <h2>Tell me what you need</h2>
+      <p class="sub" style="margin-left:auto;margin-right:auto">Reply within 1 business day. A free 15-minute fit check comes first, so there's zero cost to ask.</p>
+      <a class="btn" id="contact-btn" href="mailto:kayaswork@gmail.com?subject=Project%20enquiry%20%E2%80%94%20techkayacodes">Email me: kayaswork@gmail.com</a>
+      <p class="contact-meta">Include which offer you're considering (Automation Fix · Monthly Care · Website + Funnel) and 2 sentences about your goal.</p>
+      <div class="boundary-box">
+        <b>Clear boundaries:</b> Freelance projects are delivered strictly on evenings and weekends, completely independent of any daytime employer, and never involve healthcare/PHI data or payment card processing.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">techkayacodes · Queens, NY · <a href="https://github.com/techkayacodes">GitHub</a> · <a href="https://keyboardcheat.codes">Keyboard Cheat Codes</a></div>
+</footer>
+</body>
+</html>
